@@ -1,0 +1,62 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Node modules
+**/node_modules/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Expo / React Native
+**/android/
+**/ios/
+**/.expo/
+**/dist/
+**/web-build/
+**/build/
+**/.expo-shared/
+*.expo
+
+# Angular
+CorpTransportAdminApp/dist/
+CorpTransportAdminApp/node_modules/
+CorpTransportAdminApp/.angular/
+
+# Expo app
+CorpTransportMobileApp/node_modules/
+CorpTransportMobileApp/.expo/
+CorpTransportMobileApp/.expo-shared/
+CorpTransportMobileApp/android/
+CorpTransportMobileApp/ios/
+CorpTransportMobileApp/web-build/
+
+# .NET build files
+**/bin/
+**/obj/
+**/TestResults/
+*.user
+*.suo
+*.sln.docstates
+*.vs/
+
+# Visual Studio Code
+.vscode/
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+
+# npm package lock
+package-lock.json
+
+# Yarn
+yarn.lock
+
+# Expo cache
+.expo/cache/
